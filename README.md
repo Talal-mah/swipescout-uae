@@ -17,7 +17,7 @@
 
 ## What is covered
 
-3,192 offers, collected on 21 December 2026 from the public websites of Emirates NBD, ADCB, First Abu Dhabi Bank, Dubai Islamic Bank, HSBC UAE, ADIB, RAKBANK.
+3,186 offers, collected on 22 December 2026 from the public websites of Emirates NBD, ADCB, First Abu Dhabi Bank, Dubai Islamic Bank, HSBC UAE, ADIB, RAKBANK.
 Coverage is partial and differs by bank.
 
 > [!IMPORTANT]
